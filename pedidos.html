@@ -150,6 +150,7 @@
     padding-right:38px;
   }
   select#tipoCafe{ margin-bottom:8px; }
+  select#tipoCafe option:disabled{ color:#9a9a9a; }
   .field-note{
     margin:10px 0 0;
     padding:10px 14px;
@@ -438,13 +439,13 @@
       <label class="field-label" for="tipoCafe">Tipo de café</label>
       <select id="tipoCafe" name="tipoCafe" required>
         <option value="" disabled selected>Elegí un origen</option>
-        <option value="Colombia - Suave">Colombia - Suave</option>
-        <option value="Guatemala - Equilibrado">Guatemala - Equilibrado</option>
         <option value="Perú - Equilibrado">Perú - Equilibrado</option>
-        <option value="Costa Rica - Equilibrado">Costa Rica - Equilibrado</option>
         <option value="Colombia - Fuerte">Colombia - Fuerte</option>
         <option value="Brasil - Fuerte">Brasil - Fuerte</option>
         <option value="Guatemala - Fuerte">Guatemala - Fuerte</option>
+        <option value="Colombia - Suave" disabled>Colombia - Suave (no disponible)</option>
+        <option value="Guatemala - Equilibrado" disabled>Guatemala - Equilibrado (no disponible)</option>
+        <option value="Costa Rica - Equilibrado" disabled>Costa Rica - Equilibrado (no disponible)</option>
       </select>
     </div>
 
